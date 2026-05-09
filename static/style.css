@@ -1,0 +1,124 @@
+body{
+margin:0;
+font-family:Arial;
+background:#0b1220;
+color:white;
+}
+
+/* ---------------- LOGIN (FACEBOOK STYLE) ---------------- */
+#login{
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.fb-box{
+width:360px;
+padding:25px;
+background:white;
+border-radius:10px;
+box-shadow:0 10px 30px rgba(0,0,0,0.3);
+text-align:center;
+}
+
+.title{
+color:#1877f2;
+margin:0;
+font-size:40px;
+}
+
+.subtitle{
+color:#444;
+margin-bottom:15px;
+}
+
+.fb-box input{
+width:100%;
+padding:12px;
+margin:6px 0;
+border:1px solid #ddd;
+border-radius:6px;
+}
+
+.fb-box input:focus{
+border-color:#1877f2;
+outline:none;
+}
+
+.login-btn{
+width:100%;
+padding:12px;
+background:#1877f2;
+color:white;
+border:none;
+border-radius:6px;
+font-weight:bold;
+cursor:pointer;
+}
+
+.create-btn{
+width:100%;
+padding:12px;
+background:#42b72a;
+color:white;
+border:none;
+border-radius:6px;
+font-weight:bold;
+cursor:pointer;
+margin-top:5px;
+}
+
+#msg{
+margin-top:10px;
+color:#d93025;
+font-size:14px;
+}
+
+/* ---------------- APP ---------------- */
+#app{display:none;}
+
+.topbar{
+display:flex;
+gap:10px;
+padding:10px;
+background:#111827;
+}
+
+button{
+padding:8px 12px;
+background:#06b6d4;
+border:none;
+color:white;
+cursor:pointer;
+border-radius:5px;
+}
+
+/* WORKSPACE */
+.workspace{
+display:flex;
+height:90vh;
+}
+
+/* LEFT TOOLBAR */
+.left{
+width:100px;
+background:#0f172a;
+padding:10px;
+display:flex;
+flex-direction:column;
+gap:10px;
+}
+
+canvas{
+flex:1;
+border:2px solid cyan;
+background:black;
+}
+
+.right{
+width:250px;
+background:#111827;
+padding:10px;
+overflow:auto;
+}

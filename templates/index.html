@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>PACS Viewer</title>
+
+<link rel="stylesheet" href="/static/style.css">
+
+</head>
+
+<body>
+
+<!-- LOGIN -->
+<div id="login">
+
+<div class="fb-box">
+
+<h1 class="title">MammoAI</h1>
+<p class="subtitle">Doctor Annotation System</p>
+
+<input id="user" placeholder="Username">
+<input id="email" placeholder="Email">
+<input id="pass" type="password" placeholder="Password">
+
+<button class="login-btn" onclick="login()">Login</button>
+<button class="create-btn" onclick="register()">Create Account</button>
+
+<p id="msg"></p>
+
+</div>
+
+</div>
+
+<!-- APP -->
+<div id="app">
+
+<div class="topbar">
+
+<button onclick="uploadImage()">Upload</button>
+<button onclick="saveAnnotation()">Save</button>
+<button onclick="nextImage()">Next</button>
+<button onclick="prevImage()">Prev</button>
+
+<button onclick="undo()">Undo</button>
+<button onclick="redo()">Redo</button>
+
+</div>
+
+<div class="workspace">
+
+<div class="left">
+<button onclick="tool='draw'">Draw</button>
+<button onclick="tool='erase'">Erase</button>
+</div>
+
+<canvas id="canvas"></canvas>
+
+<div class="right">
+<h3>Coordinates</h3>
+<div id="coords"></div>
+</div>
+
+</div>
+
+<input type="file" id="file">
+
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
